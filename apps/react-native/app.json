@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Skill Showcase",
+    "slug": "skill-showcase",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "skillshowcase",
+    "userInterfaceStyle": "automatic",
+    "ios": { "supportsTablet": true },
+    "android": { "package": "com.artfudpro.skillshowcase" }
+  }
+}

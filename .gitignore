@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+Pods/
+.dart_tool/
+.pub-cache/
+.pub/
+
+# Builds
+build/
+dist/
+DerivedData/
+*.apk
+*.aab
+*.ipa
+*.app
+*.xcarchive
+xcuserdata/
+*.xcuserstate
+
+# Android
+.gradle/
+local.properties
+*.iml
+.idea/
+captures/
+
+# iOS
+*.xcworkspace/xcuserdata/
+*.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+
+# Flutter
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-*.json
+version
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
